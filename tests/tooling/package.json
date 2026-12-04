@@ -1,0 +1,8 @@
+{
+  "name": "fluxolab-dom-tests",
+  "private": true,
+  "description": "Dependências usadas somente na verificação DOM dos HTML do FluxoLab",
+  "dependencies": {
+    "linkedom": "0.18.15"
+  }
+}

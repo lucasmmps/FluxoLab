@@ -115,3 +115,7 @@ Ao alterar a interface do aluno, manter o HTML separado e sua cópia embutida no
 ## Versão 22:48 — conexões
 
 Uma saída por origem; decisões possuem uma saída independente para Verdadeiro e outra para Falso. Arrastar novamente a saída existente usa a prévia de reconexão sem alterar a seta original até confirmar um destino; soltar fora de uma peça preserva a anterior. Conexão por clique pergunta V/F nas decisões. A seta selecionada mantém a cor azul e exibe botão × à direita da ponta para exclusão. Alterações aplicadas ao Educador e ao Aluno, com template embutido sincronizado. Sintaxe, substituição por origem e independência V/F verificadas; 13 testes de regressão de etapas passaram. Visual ainda não validado no navegador. Versão intermediária preservada como referência na entrega de 04/12/2026.
+
+
+## Etapa 1 — feature/conexoes (07/12/2026)
+Branch experimental, sem integração à main. Conectores ocupados são omitidos na renderização, independentemente por saída V/F, usando connectionSlot existente. A exclusão libera a saída na próxima renderização. Reconexão existente e regras de entrada preservadas. Modelo do aluno embutido sincronizado. Novos tokens e validação avançada ainda não implementados. Testes de navegador e regressão pendentes; verificação textual das substituições e sincronização realizada.

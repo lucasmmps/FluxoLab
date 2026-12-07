@@ -119,3 +119,7 @@ Uma saída por origem; decisões possuem uma saída independente para Verdadeiro
 
 ## Etapa 1 — feature/conexoes (07/12/2026)
 Branch experimental, sem integração à main. Conectores ocupados são omitidos na renderização, independentemente por saída V/F, usando connectionSlot existente. A exclusão libera a saída na próxima renderização. Reconexão existente e regras de entrada preservadas. Modelo do aluno embutido sincronizado. Novos tokens e validação avançada ainda não implementados. Testes de navegador e regressão pendentes; verificação textual das substituições e sincronização realizada.
+
+
+## Etapa 2 — feature/setas-animadas (07/12/2026)
+Renderização visual de setas com 8 px, listras de 8 px, velocidade 10 unidades do grid/s, ponta com gradiente repetido animado, seleção com contorno azul e ampliação do X por proximidade. Paleta de repetição e conclusão azul-claro e desenho quadriculado preparados para futuros contextos (flowKind/enclosingLoop); ainda não há tokens nem análise de aninhamento. Geometria aproximada por amostragem Bézier. Testes de navegador, desempenho e regressão pendentes. Modelo embutido sincronizado.
